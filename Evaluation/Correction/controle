@@ -1,0 +1,7 @@
+<?php
+
+$nb = 1;
+while ($nb <= 5) {
+    $nb = $nb++;
+}
+echo $nb;
